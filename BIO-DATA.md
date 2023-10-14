@@ -1,1 +1,12 @@
-Welcome to the Repo-16 wiki!
+# Team Introduction 
+|SPECIFICATIONS|PERSON 1|PERSON 2|PERSON 3|PERSON 4|PERSON 5|
+|--------------|--------|--------|--------|--------|--------|
+|IMAGE:|
+|NAME:| RAVEESH NAYAK | SAHANA B SULEGAVI | RASHMI MALLAYYA MATHAPATI | PRAJWAL ARAVATTI | PRAMOD BHAT |
+|ADDRESS:|KLE TECH UNIVERSITY |KLE TECH UNIVERSITY |KLE TECH UNIVERSITY |KLE TECH UNIVERSITY |KLE TECH UNIVERSITY |
+|EMAIL:|01fe23bCS295@kletech.ac.in | 01fe23bCS301@kletech.ac.in | 01fe23bCS300@kletech.ac.in | 01fe23bCS299@kletech.ac.in | 01fe23bCS296@kletech.ac.in |
+|INTEREST:| BADMINTON , VOLLEYBALL | GAMING , ADVENTURE | BADMINTON  | CODING | PROGRAMMING |
+|SPECIAL SKILLS:| - | - | - | - | - |
+|GITHUB :| Raveeshnayak | Sahanabs01 | Rashmimallayya | PrajwalAravatti | - |
+
+

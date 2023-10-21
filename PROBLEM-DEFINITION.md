@@ -8,7 +8,7 @@ Design a semiautomatic garbage sorting machine,which is able to do accurate and 
 |1|Machine should display the type of item|
 |2|Machine is primarily used for commercial purpose|
 |3|Machine should be portable|
-### 1.2 Fumctions and Objectives
+### 1.2 Functions and Objectives
 | SI no. |Functions | Objectives |
 |--------|----------|------------|
 |1|Machine should display the type of item|Machine should work in Semi automatic manner|

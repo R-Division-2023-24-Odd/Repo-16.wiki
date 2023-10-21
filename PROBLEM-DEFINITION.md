@@ -51,3 +51,4 @@ Arduino Based Item Sorting Machine
 |2|Machine is primarily used for commercial purpose|
 |3|machine should be portable|
 ### Problem Defination 
+Design a semiautomatic garbage sorting machine,which is able to do accurate and proper sorting.The machine should occupy less volume and it should be portable.The machine should be able to work both with power supply and battery.Machine should be build with least cost  and it should be completed within small period of time.

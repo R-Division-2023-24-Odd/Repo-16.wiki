@@ -1,6 +1,34 @@
 ## Need Statement : 
 Arduino Based Item Sorting Machine
-### 1.1 Questions and Answers
+### Problem Defination 
+Design a semiautomatic garbage sorting machine,which is able to do accurate and proper sorting.The machine should occupy less volume and it should be portable.The machine should be able to work both with power supply and battery.machine should be built with low budget and it should be completed within small period of time.
+### 1.1 Establish Function
+| SI no. | Function |
+|--------|----------|
+|1|Machine should display the type of item|
+|2|Machine is primarily used for commercial purpose|
+|3|Machine should be portable|
+### 1.2 Identifying Objectives
+| SI no. |Functions | Objectives |
+|--------|----------|------------|
+|1|Machine should display the type of item|Machine should work in Semi automatic manner|
+|2|Machine is primarily used for commercial purpose|Machine should work on both battery and power supply|
+|3|Machine should be portable|Machine should contain parts to change programming of the machine|
+|4||disposal of items should take place manually|
+### 1.2 Identifying Objectives
+| SI no. |Functions | Objectives | Constraint |
+|--------|----------|------------|------------|
+|1|Machine should display the type of item|Machine should work in Semi automatic manner|The Budget for the machine is 5,000 Rs|
+|2|Machine is primarily used for commercial purpose|Machine should work on both battery and power supply|The machine should be built within 3 months|
+|3|Machine should be portable|Machine should contain parts to change programming of the machine|Size of the machine should be 2ft*2ft*2ft|
+|4||disposal of items should take place manually|Weight of the machine should be 5Kg|
+|5|||Machine should sense only 1 item at a time|
+|6|||Machine should work on 220 V supply|
+|7|||Machine should have low maintenance|
+|8|||Machine should conatin 3 partitions in waste bins|
+|9|||12v2 amp should be the range of supplied power|
+|10|||Machine should contain 3types of sensors|
+### 1.4 Questions and Answers
 | SI no. | Questions | Answers | Objective | Function | Constraint |
 |--------|-----------|---------|-----------|----------|------------|
 |1|What is the budget?|5000 Rs| | | ✔ |
@@ -24,31 +52,4 @@ Arduino Based Item Sorting Machine
 |19|What is the mode of movements of items?|Conveyer belt| | | |
 |20|What is the efficiency of sorting?|90%| | | ✔ |
 |21|Is the process of disposal manual or automatic?|Manual| ✔ | | |
-### 1.2 Identifying Objectives
-| SI no. | Objectives |
-|--------|------------|
-|1|Machine should work in Semi automatic manner|
-|2|Machine should work on both battery and power supply|
-|3|Machine should contain parts to change programming of the machine|
-|4|disposal of items should take place manually|
-### 1.3  Identify Constraint
-| SI no. | Constraint |
-|--------|------------|
-|1|The Budget for the machine is 5,000 Rs|
-|2|The machine should be built within 3 months|
-|3|Size of the machine should be 2ft*2ft*2ft|
-|4|Weight of the machine should be 5Kg|
-|5|Machine should sense only 1 item at a time|
-|6|Machine should work on 220 V supply|
-|7|Machine should have low maintenance|
-|8|Machine should conatin 3 partitions in waste bins|
-|9|12v2 amp should be the range of supplied power|
-|10|Machine should contain 3types of sensors|
-### 1.4 Establish Function
-| SI no. | Function |
-|--------|----------|
-|1|Machine should display the type of item|
-|2|Machine is primarily used for commercial purpose|
-|3|machine should be portable|
-### Problem Defination 
-Design a semiautomatic garbage sorting machine,which is able to do accurate and proper sorting.The machine should occupy less volume and it should be portable.The machine should be able to work both with power supply and battery.Machine should be build with least cost  and it should be completed within small period of time.
+

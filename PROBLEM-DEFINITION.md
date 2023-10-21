@@ -27,26 +27,27 @@ Arduino Based Item Sorting Machine
 ### 1.2 
 | SI no. | Objectives |
 |--------|------------|
-|1||
-|2||
-|3| |
-|4||
-|5||
+|1|Machine should work in Semi automatic manner|
+|2|Machine should work on both battery and power supply|
+|3|Machine should contain parts to change programming of the machine|
+|4|disposal of items should take place manually|
 ### 1.3  
 | SI no. | Constraint |
 |--------|------------|
 |1|The Budget for the machine is 5,000 Rs|
-|2| |
+|2|The machine should be built within 3 months|
 |3|Size of the machine should be 2ft*2ft*2ft|
 |4|Weight of the machine should be 5Kg|
+|5|Machine should sense only 1 item at a time|
+|6|Machine should work on 220 V supply|
+|7|Machine should have low maintenance|
+|8|Machine should conatin 3 partitions in waste bins|
+|9|12v2 amp should be the range of supplied power|
+|10|Machine should contain 3types of sensors|
 ### 1.4 Establish Function
 | SI no. | Function |
 |--------|----------|
-|1||
-|3||
-|4||
-|5||
-|6||
-|7||
-|8||
+|1|Machine should display the type of item|
+|2|Machine is primarily used for commercial purpose|
+|3|machine should be portable|
 ### Problem Defination 

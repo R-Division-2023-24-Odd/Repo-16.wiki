@@ -1,0 +1,52 @@
+## Need Statement : 
+Arduino Based Item Sorting Machine
+### 1.1 
+| SI no. | Questions | Answers | Objective | Function | Constraint |
+|--------|-----------|---------|-----------|----------|------------|
+|1|What is the budget?|5000 Rs| | | ✔ |
+|2|What are the dimensions of the machine?|2ft2ft*2ft| | | ✔ |
+|3|Whether the machine should be fully automatic or semi automatic?|Semi automatic|✔ |
+|4|What is the time required for completion?|3 months| | | ✔ |
+|5|What is the number of items sensed at a time?|1 item| | | ✔ |
+|6|Should the machine work on battery or power supply?|Both| ✔ | | |
+|7|Should the screen display the tpye of item?|yes| | ✔ |
+|8|Should it contain parts to change the programming of the machine?|Yes| ✔ | | |
+|9|Should the machine have high or low maintenance?|Low maintenance| | | ✔|
+|10|What should be the weight of the machine?|5 kg| | | ✔ |
+|11|what is the primary use of machine?|commercial use| | ✔ | |
+|12|At what voltage should the machine be used?|220 v| | | ✔ |
+|13|Whether the model should br 3D or 2D?|3D| | | ✔ | 
+|14|What should be the quality of the materials used for the machine?|High quality| | | | 
+|15|Number of partitions in the wastebins?|3 partitions| | | ✔|
+|16|What should be the range of supplied power?|12v2 amp| | | ✔ |
+|17|What is the number of types of the sensors required?|3 types| | | ✔ |
+|18|Should the machine be portable or not?|Portable| | ✔ | |
+|19|What is the mode of movements of items?|Conveyer belt| | | |
+|20|What is the efficiency of sorting?|90%| | | ✔ |
+|21|Is the process of disposal manual or automatic?|Manual| ✔ | | |
+### 1.2 
+| SI no. | Objectives |
+|--------|------------|
+|1||
+|2||
+|3| |
+|4||
+|5||
+### 1.3  
+| SI no. | Constraint |
+|--------|------------|
+|1|The Budget for the machine is 5,000 Rs|
+|2| |
+|3|Size of the machine should be 2ft*2ft*2ft|
+|4|Weight of the machine should be 5Kg|
+### 1.4 Establish Function
+| SI no. | Function |
+|--------|----------|
+|1||
+|3||
+|4||
+|5||
+|6||
+|7||
+|8||
+### Problem Defination 

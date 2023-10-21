@@ -2,20 +2,20 @@
 Arduino Based Item Sorting Machine
 ### Problem Defination 
 Design a semiautomatic garbage sorting machine,which is able to do accurate and proper sorting.The machine should occupy less volume and it should be portable.The machine should be able to work both with power supply and battery.machine should be built with low budget and it should be completed within small period of time.
-### 1.1 Establish Function
-| SI no. | Function |
+### 1.1 Functions
+| SI no. | Functions |
 |--------|----------|
 |1|Machine should display the type of item|
 |2|Machine is primarily used for commercial purpose|
 |3|Machine should be portable|
-### 1.2 Identifying Objectives
+### 1.2 Fumctions and Objectives
 | SI no. |Functions | Objectives |
 |--------|----------|------------|
 |1|Machine should display the type of item|Machine should work in Semi automatic manner|
 |2|Machine is primarily used for commercial purpose|Machine should work on both battery and power supply|
 |3|Machine should be portable|Machine should contain parts to change programming of the machine|
 |4||disposal of items should take place manually|
-### 1.2 Identifying Objectives
+### 1.2 Functions , Objectives and Constraint
 | SI no. |Functions | Objectives | Constraint |
 |--------|----------|------------|------------|
 |1|Machine should display the type of item|Machine should work in Semi automatic manner|The Budget for the machine is 5,000 Rs|

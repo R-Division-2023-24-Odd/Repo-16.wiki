@@ -1,6 +1,6 @@
 ## Need Statement : 
 Arduino Based Item Sorting Machine
-### 1.1 
+### 1.1 Questions and Answers
 | SI no. | Questions | Answers | Objective | Function | Constraint |
 |--------|-----------|---------|-----------|----------|------------|
 |1|What is the budget?|5000 Rs| | | ✔ |
@@ -24,14 +24,14 @@ Arduino Based Item Sorting Machine
 |19|What is the mode of movements of items?|Conveyer belt| | | |
 |20|What is the efficiency of sorting?|90%| | | ✔ |
 |21|Is the process of disposal manual or automatic?|Manual| ✔ | | |
-### 1.2 
+### 1.2 Identifying Objectives
 | SI no. | Objectives |
 |--------|------------|
 |1|Machine should work in Semi automatic manner|
 |2|Machine should work on both battery and power supply|
 |3|Machine should contain parts to change programming of the machine|
 |4|disposal of items should take place manually|
-### 1.3  
+### 1.3  Identify Constraint
 | SI no. | Constraint |
 |--------|------------|
 |1|The Budget for the machine is 5,000 Rs|
